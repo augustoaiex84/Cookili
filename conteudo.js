@@ -51,8 +51,8 @@ window.COOKILI = {
     texto: "Cookies artesanais feitos com amor, ingredientes premium e um toque de magia. Experimente a perfeição quentinha e macia em cada mordida.",
     imagem: "imagens/hero.jpg",
     numeros: [
-      { valor: "50K+", legenda: "Clientes Felizes" },
-      { valor: "12+",  legenda: "Sabores Únicos" },
+      { valor: "500+", legenda: "Clientes Felizes" },
+      { valor: "6",    legenda: "Sabores Únicos" },
       { valor: "4.9",  legenda: "Avaliação" }
     ]
   },
@@ -120,14 +120,14 @@ window.COOKILI = {
     subtitulo: "A Cookili fabrica cookies artesanais e manuais com produtos de qualidade e sem nenhum conservante.",
     paragrafos: [
       "A Cookili nasceu em 2019, na cozinha de casa. Tudo começou com uma receita feita com muito carinho para receber convidados e amigos, e ela deu tão certo que eles não paravam de pedir mais.",
-      "Os pedidos viraram encomendas, e as encomendas viraram um hobby que logo se transformou em trabalho. Naquela época, eu estava afastada do emprego para cuidar do meu filho, que precisava de mim, e os cookies passaram a fazer parte da nossa rotina. Cheguei a vender meus cookies dentro de uma empresa importante, até que veio a pandemia e tudo precisou parar.",
+      "Os pedidos viraram encomendas, e as encomendas viraram um hobby que logo se transformou em trabalho. Naquela época, eu estava afastada do emprego para cuidar do meu filho, que precisava de mim, e os cookies passaram a fazer parte da nossa rotina. Cheguei a vender meus cookies em grandes empresas, até que veio a pandemia.",
       "Passada a pandemia, voltei para a cozinha com o mesmo carinho de sempre. Foi assim que nasceu a Cookili como ela é hoje: cookies feitos à mão, vendidos por encomenda e em alguns eventos, levando um pedacinho dessa história em cada mordida."
     ],
     // icone pode ser: "coracao", "medalha", "pessoas", "estrela", "folha"
     diferenciais: [
       { icone: "coracao", titulo: "Feitos com Amor", texto: "Cada cookie é preparado à mão com dedicação e carinho, como se fosse para nossa própria família." },
-      { icone: "medalha", titulo: "Ingredientes Premium", texto: "Selecionamos os melhores ingredientes do mercado para garantir sabor e qualidade incomparáveis." },
-      { icone: "pessoas", titulo: "Comunidade Feliz", texto: "Mais de 50 mil clientes satisfeitos que confiam em nós para adoçar seus momentos especiais." }
+      { icone: "medalha", titulo: "Ingredientes Premium", texto: "Selecionamos os melhores ingredientes do mercado, sem nenhum conservante, para garantir sabor e qualidade incomparáveis." },
+      { icone: "pessoas", titulo: "Comunidade Feliz", texto: "Mais de 500 clientes satisfeitos que confiam em nós para adoçar seus momentos especiais." }
     ]
   },
 

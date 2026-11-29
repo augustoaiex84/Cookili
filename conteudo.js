@@ -83,7 +83,7 @@ window.COOKILI = {
         disponivel: true
       },
       {
-        nome: "Recheado de Nutella",
+        nome: "Recheio de Nutella",
         preco: "12,00",
         descricao: "Massa tradicional com bastante recheio de Nutella.",
         imagem: "imagens/brownie-de-chocolate.jpg",
@@ -97,16 +97,16 @@ window.COOKILI = {
         disponivel: true
       },
       {
-        nome: "3 Chocolates",
+        nome: "Três Chocolates",
         preco: "15,00",
-        descricao: "Deliciosa massa de cacau, gotas de chocolate ao leite e chocolate branco",
+        descricao: "Deliciosa massa de cacau, gotas de chocolate ao leite e chocolate branco.",
         imagem: "imagens/pistache.jpg",
         disponivel: true
       },
       {
         nome: "Marmitinha",
         preco: "18,00",
-        descricao: "Massa de leite ninho, recheado com Nutella e finalizado com leite ninho por cima. Siiim, pode ir no micro-ondas e quentinho fica melhor ainda",
+        descricao: "Massa de leite ninho, recheado com Nutella e finalizado com leite ninho por cima. Siiim, pode ir no micro-ondas e quentinho fica melhor ainda!",
         imagem: "imagens/chocolate-branco.jpg",
         disponivel: true
       }

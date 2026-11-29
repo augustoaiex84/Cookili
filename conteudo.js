@@ -117,7 +117,7 @@ window.COOKILI = {
      Use **palavra** para deixar em negrito. */
   sobre: {
     titulo: "Nossa História",
-    subtitulo: "A Cookili fabrica cookies artesanais e manuais com produtos de qualidade e sem nenhum conservante.",
+    subtitulo: "A Cookili fabrica cookies artesanais, com produtos de qualidade e sem nenhum conservante.",
     paragrafos: [
       "A Cookili nasceu em 2019, na cozinha de casa. Tudo começou com uma receita feita com muito carinho para receber convidados e amigos, e ela deu tão certo que eles não paravam de pedir mais.",
       "Os pedidos viraram encomendas, e as encomendas viraram um hobby que logo se transformou em trabalho. Naquela época, eu estava afastada do emprego para cuidar do meu filho, que precisava de mim, e os cookies passaram a fazer parte da nossa rotina. Cheguei a vender meus cookies em grandes empresas, até que veio a pandemia.",

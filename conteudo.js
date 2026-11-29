@@ -120,7 +120,7 @@ window.COOKILI = {
     subtitulo: "A Cookili fabrica cookies artesanais, com produtos de qualidade e sem nenhum conservante.",
     paragrafos: [
       "A Cookili nasceu em 2019, na cozinha de casa. Tudo começou com uma receita feita com muito carinho para receber convidados e amigos, e ela deu tão certo que eles não paravam de pedir mais.",
-      "Os pedidos viraram encomendas, e as encomendas viraram um hobby que logo se transformou em trabalho. Naquela época, eu estava afastada do emprego para cuidar do meu filho, que precisava de mim, e os cookies passaram a fazer parte da nossa rotina. Cheguei a vender meus cookies em grandes empresas, até que veio a pandemia.",
+      "Os pedidos viraram encomendas, as encomendas viraram um hobby e logo se transformou em empreendedorismo. Naquela época, eu estava afastada do emprego para cuidar do meu filho, que precisava de mim, e os cookies passaram a fazer parte da nossa rotina. Começei a vender os cookies em grandes empresas, até que veio a pandemia.",
       "Passada a pandemia, voltei para a cozinha com o mesmo carinho de sempre. Foi assim que nasceu a Cookili como ela é hoje: cookies feitos à mão, vendidos por encomenda e em alguns eventos, levando um pedacinho dessa história em cada mordida."
     ],
     // icone pode ser: "coracao", "medalha", "pessoas", "estrela", "folha"

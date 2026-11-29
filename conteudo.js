@@ -62,7 +62,8 @@ window.COOKILI = {
      último (com vírgula entre eles) e troque os dados.
      Para REMOVER: apague o bloco inteiro { ... } e a vírgula.
      Para ESCONDER temporariamente: mude disponivel para false.
-     Imagens: envie a foto para a pasta "imagens" (quadrada, ~600x600). */
+     Imagens: envie a foto para a pasta "imagens" (quadrada, ~800x800).
+     Sem foto ainda? Deixe imagem: "" e o site mostra "Foto em breve". */
   cardapio: {
     etiqueta: "Nosso Cardápio",
     titulo: "Favoritos do Público",
@@ -72,42 +73,42 @@ window.COOKILI = {
         nome: "Tradicional",
         preco: "12,00",
         descricao: "O clássico irresistível: massa tradicional com muitas gotas de chocolate meio amargo.",
-        imagem: "imagens/gotas-de-chocolate.jpg",
+        imagem: "imagens/tradicional.jpg",
         disponivel: true
       },
       {
         nome: "Nozes",
         preco: "10,00",
         descricao: "Massa tradicional, pedaços de nozes e gotas de chocolate meio amargo.",
-        imagem: "imagens/aveia-com-passas.jpg",
+        imagem: "imagens/nozes.jpg",
         disponivel: true
       },
       {
         nome: "Recheio de Nutella",
         preco: "12,00",
         descricao: "Massa tradicional com bastante recheio de Nutella.",
-        imagem: "imagens/brownie-de-chocolate.jpg",
+        imagem: "imagens/recheio-de-nutella.jpg",
         disponivel: true
       },
       {
         nome: "Ninho com Nutella",
         preco: "13,00",
         descricao: "Massa de leite ninho, super recheado com Nutella e finalizado com leite ninho por cima.",
-        imagem: "imagens/mms.jpg",
+        imagem: "",
         disponivel: true
       },
       {
         nome: "Três Chocolates",
         preco: "15,00",
         descricao: "Deliciosa massa de cacau, gotas de chocolate ao leite e chocolate branco.",
-        imagem: "imagens/pistache.jpg",
+        imagem: "imagens/tres-chocolates.jpg",
         disponivel: true
       },
       {
         nome: "Marmitinha",
         preco: "18,00",
         descricao: "Massa de leite ninho, recheado com Nutella e finalizado com leite ninho por cima. Siiim, pode ir no micro-ondas e quentinho fica melhor ainda!",
-        imagem: "imagens/chocolate-branco.jpg",
+        imagem: "imagens/marmitinha.jpg",
         disponivel: true
       }
     ]

@@ -40,7 +40,7 @@ Quase tudo fica em **um arquivo só: `conteudo.js`**. Ali estão os textos, sabo
 
 ### Trocar ou adicionar fotos
 1. Abra a pasta **`imagens`** no GitHub, clique em **Add file > Upload files** e envie a foto.
-   - De preferência **quadrada** (600×600 px ou mais), em `.jpg`, com menos de 300 KB.
+   - De preferência **quadrada** (800×800 px ou mais), em `.jpg`, com menos de 300 KB.
    - Nome sem espaços nem acentos, ex.: `cookie-de-nutella.jpg`.
 2. Em `conteudo.js`, aponte o sabor para ela: `imagem: "imagens/cookie-de-nutella.jpg"`.
 

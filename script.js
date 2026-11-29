@@ -109,14 +109,21 @@
   produtos.forEach(function (p, i) {
     var li = el("li", "produto revelar");
     var foto = el("div", "produto__imagem");
-    var img = el("img");
-    img.src = p.imagem;
-    img.alt = "Cookie " + p.nome;
-    img.loading = "lazy";
-    img.decoding = "async";
-    img.width = 500;
-    img.height = 500;
-    foto.appendChild(img);
+    if (p.imagem) {
+      var img = el("img");
+      img.src = p.imagem;
+      img.alt = "Cookie " + p.nome;
+      img.loading = "lazy";
+      img.decoding = "async";
+      img.width = 800;
+      img.height = 800;
+      foto.appendChild(img);
+    } else {
+      foto.classList.add("produto__imagem--vazia");
+      var marca = document.querySelector(".marca__icone").cloneNode(true);
+      foto.appendChild(marca);
+      foto.appendChild(el("span", null, "Foto em breve"));
+    }
 
     var cabeca = el("div", "produto__cabeca");
     cabeca.appendChild(el("h3", "produto__nome", p.nome));
@@ -335,9 +342,8 @@
     Object.keys(itens).forEach(function (n) {
       var p = porNome[n];
       var li = el("li", "carrinho__item");
-      var img = el("img");
-      img.src = p.imagem;
-      img.alt = "";
+      var img = el(p.imagem ? "img" : "div", "carrinho__miniatura");
+      if (p.imagem) { img.src = p.imagem; img.alt = ""; }
       var info = el("div");
       info.appendChild(el("h3", null, p.nome));
       info.appendChild(el("small", null, moeda(paraNumero(p.preco))));

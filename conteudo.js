@@ -69,44 +69,44 @@ window.COOKILI = {
     texto: "Descubra nossos cookies mais amados, feitos fresquinhos toda manhã com os melhores ingredientes.",
     produtos: [
       {
-        nome: "Gotas de Chocolate",
+        nome: "Tradicional",
         preco: "12,00",
-        descricao: "O clássico irresistível: massa amanteigada e muitas gotas de chocolate meio amargo.",
+        descricao: "O clássico irresistível: massa tradicional com muitas gotas de chocolate meio amargo.",
         imagem: "imagens/gotas-de-chocolate.jpg",
         disponivel: true
       },
       {
-        nome: "Aveia com Passas",
+        nome: "Nozes",
         preco: "10,00",
-        descricao: "Aconchegante e macio, com aveia em flocos, uvas-passas e um toque de canela.",
+        descricao: "Massa tradicional, pedaços de nozes e gotas de chocolate meio amargo.",
         imagem: "imagens/aveia-com-passas.jpg",
         disponivel: true
       },
       {
-        nome: "Brownie de Chocolate",
+        nome: "Recheado de Nutella",
         preco: "12,00",
-        descricao: "Intenso e úmido por dentro, com casquinha craquelada de puro chocolate.",
+        descricao: "Massa tradicional com bastante recheio de Nutella.",
         imagem: "imagens/brownie-de-chocolate.jpg",
         disponivel: true
       },
       {
-        nome: "Cookie de M&M's",
+        nome: "Ninho com Nutella",
         preco: "13,00",
-        descricao: "Colorido e divertido, com M&M's crocantes em uma massa macia de baunilha.",
+        descricao: "Massa de leite ninho, super recheado com Nutella e finalizado com leite ninho por cima.",
         imagem: "imagens/mms.jpg",
         disponivel: true
       },
       {
-        nome: "Cookie de Pistache",
+        nome: "3 Chocolates",
         preco: "15,00",
-        descricao: "Sofisticado e único, com pistaches torrados e um toque de flor de sal.",
+        descricao: "Deliciosa massa de cacau, gotas de chocolate ao leite e chocolate branco",
         imagem: "imagens/pistache.jpg",
         disponivel: true
       },
       {
-        nome: "Cookie de Chocolate Branco",
-        preco: "12,00",
-        descricao: "Doce e cremoso, repleto de pedaços generosos de chocolate branco belga.",
+        nome: "Marmitinha",
+        preco: "18,00",
+        descricao: "Massa de leite ninho, recheado com Nutella e finalizado com leite ninho por cima. Siiim, pode ir no micro-ondas e quentinho fica melhor ainda",
         imagem: "imagens/chocolate-branco.jpg",
         disponivel: true
       }

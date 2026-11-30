@@ -71,35 +71,35 @@ window.COOKILI = {
     produtos: [
       {
         nome: "Tradicional",
-        preco: "12,00",
+        preco: "16,00",
         descricao: "O clássico irresistível: massa tradicional com muitas gotas de chocolate meio amargo.",
         imagem: "imagens/tradicional.jpg",
         disponivel: true
       },
       {
         nome: "Nozes",
-        preco: "10,00",
+        preco: "18,00",
         descricao: "Massa tradicional, pedaços de nozes e gotas de chocolate meio amargo.",
         imagem: "imagens/nozes.jpg",
         disponivel: true
       },
       {
         nome: "Recheio de Nutella",
-        preco: "12,00",
+        preco: "18,00",
         descricao: "Massa tradicional com bastante recheio de Nutella.",
         imagem: "imagens/recheio-de-nutella.jpg",
         disponivel: true
       },
       {
         nome: "Ninho com Nutella",
-        preco: "13,00",
+        preco: "18,00",
         descricao: "Massa de leite ninho, super recheado com Nutella e finalizado com leite ninho por cima.",
         imagem: "",
         disponivel: true
       },
       {
         nome: "Três Chocolates",
-        preco: "15,00",
+        preco: "18,00",
         descricao: "Deliciosa massa de cacau, gotas de chocolate ao leite e chocolate branco.",
         imagem: "imagens/tres-chocolates.jpg",
         disponivel: true

@@ -152,10 +152,10 @@ window.COOKILI = {
     semFeiras: "Novas datas em breve! Acompanhe nosso Instagram para não perder nenhuma feira.",
     lista: [
       {
-        nome: "Feira Medieval",
-        data: "05/12/2026",
-        dataFim: "06/12/2026",
-        horario: "10h às 18h",
+        nome: "Natal Radical",
+        data: "09/12/2026",
+        dataFim: "23/12/2026",
+        horario: "14h às 22h",
         local: "Praça Ayrton Senna",
         endereco: "Rua Curitiba, 290 - Paraíso - São Paulo, SP",
         link: "",

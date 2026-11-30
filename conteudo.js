@@ -152,7 +152,7 @@ window.COOKILI = {
     semFeiras: "Novas datas em breve! Acompanhe nosso Instagram para não perder nenhuma feira.",
     lista: [
       {
-        nome: "Natal Radical",
+        nome: "Natal Radical - AGUARDANDO CONFIRMAÇÃO",
         data: "09/12/2026",
         dataFim: "23/12/2026",
         horario: "14h às 22h",

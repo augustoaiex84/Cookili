@@ -148,7 +148,7 @@ window.COOKILI = {
   feiras: {
     etiqueta: "Agenda",
     titulo: "Próximas Feiras",
-    texto: "Venha provar nossos cookies pessoalmente! Confira onde vamos estar nas próximas semanas.",
+    texto: "Venha provar nossos cookies pessoalmente! Confira onde estaremos nas próximas semanas.",
     semFeiras: "Novas datas em breve! Acompanhe nosso Instagram para não perder nenhuma feira.",
     lista: [
       {

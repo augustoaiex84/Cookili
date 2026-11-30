@@ -71,42 +71,42 @@ window.COOKILI = {
     produtos: [
       {
         nome: "Tradicional",
-        preco: "16,00",
+        preco: "14,00",
         descricao: "O clássico irresistível: massa tradicional com muitas gotas de chocolate meio amargo.",
         imagem: "imagens/tradicional.jpg",
         disponivel: true
       },
       {
         nome: "Nozes",
-        preco: "18,00",
+        preco: "16,00",
         descricao: "Massa tradicional, pedaços de nozes e gotas de chocolate meio amargo.",
         imagem: "imagens/nozes.jpg",
         disponivel: true
       },
       {
         nome: "Recheio de Nutella",
-        preco: "18,00",
+        preco: "16,00",
         descricao: "Massa tradicional com bastante recheio de Nutella.",
         imagem: "imagens/recheio-de-nutella.jpg",
         disponivel: true
       },
       {
         nome: "Ninho com Nutella",
-        preco: "18,00",
+        preco: "16,00",
         descricao: "Massa de leite ninho, super recheado com Nutella e finalizado com leite ninho por cima.",
         imagem: "",
         disponivel: true
       },
       {
         nome: "Três Chocolates",
-        preco: "18,00",
+        preco: "16,00",
         descricao: "Deliciosa massa de cacau, gotas de chocolate ao leite e chocolate branco.",
         imagem: "imagens/tres-chocolates.jpg",
         disponivel: true
       },
       {
         nome: "Marmitinha",
-        preco: "18,00",
+        preco: "16,00",
         descricao: "Massa de leite ninho, recheado com Nutella e finalizado com leite ninho por cima. Siiim, pode ir no micro-ondas e quentinho fica melhor ainda!",
         imagem: "imagens/marmitinha.jpg",
         disponivel: true

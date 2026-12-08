@@ -166,6 +166,41 @@ button { font: inherit; cursor: pointer; }
 .produto__botao:hover { background: var(--caramelo); transform: translateY(-1px); }
 .produto__botao.adicionado { background: var(--laranja); color: #fff; }
 
+/* ---------- Encomendas e eventos ---------- */
+.encomendas {
+  display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 56px; align-items: center;
+  background: var(--creme-escuro); border-radius: 40px; padding: 64px; box-shadow: var(--sombra);
+  position: relative; overflow: hidden; overflow: clip;
+}
+.encomendas::before {
+  content: ""; position: absolute; width: 420px; height: 420px; right: -140px; top: -160px;
+  background: radial-gradient(circle, rgba(240, 169, 44, .22), transparent 70%); pointer-events: none;
+}
+.encomendas__texto { position: relative; }
+.encomendas__texto .secao__titulo { margin-bottom: 16px; }
+.encomendas__beneficios { display: grid; gap: 14px; margin-top: 32px; }
+.encomendas__beneficios li { display: flex; gap: 12px; align-items: flex-start; font-size: 1.05rem; }
+.encomendas__beneficios svg {
+  width: 26px; height: 26px; padding: 5px; flex-shrink: 0; border-radius: 50%;
+  background: var(--degrade); color: #fff;
+}
+.encomendas__form { position: relative; background: #fff; border-radius: var(--raio); padding: 32px; box-shadow: 0 20px 50px -24px rgba(120, 70, 30, .35); display: grid; gap: 18px; }
+.encomendas__form h3 { font-size: 1.5rem; }
+.campo { display: grid; gap: 6px; min-width: 0; }
+.campo > span { font-weight: 600; color: var(--chocolate); font-size: .95rem; }
+.campo em { font-weight: 400; font-style: normal; color: var(--texto); }
+.campo small { font-size: .85rem; }
+.campo input[type="date"] { min-width: 0; -webkit-appearance: none; appearance: none; }
+.campo input, .campo select, .campo textarea {
+  width: 100%; min-height: 48px; padding: 12px 14px; border: 1px solid var(--borda); border-radius: 14px;
+  background: var(--creme); color: var(--chocolate); font: inherit; font-size: 1rem;
+  transition: border-color .2s, box-shadow .2s;
+}
+.campo textarea { resize: vertical; min-height: 84px; }
+.campo input:focus, .campo select:focus, .campo textarea:focus { outline: none; border-color: var(--caramelo); box-shadow: 0 0 0 3px rgba(240, 169, 44, .25); }
+.campo input[aria-invalid="true"] { border-color: #C0392B; box-shadow: 0 0 0 3px rgba(192, 57, 43, .15); }
+.campo-linha { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 16px; align-items: start; }
+
 /* ---------- Sobre ---------- */
 .sobre__grade { display: grid; grid-template-columns: 1fr 1fr; gap: 64px; align-items: center; }
 .sobre__texto p { font-size: 1.15rem; line-height: 1.85; }
@@ -267,7 +302,8 @@ button { font: inherit; cursor: pointer; }
    ===================================================================== */
 @media (max-width: 1024px) {
   .produtos { grid-template-columns: repeat(2, 1fr); gap: 28px; }
-  .menu { gap: 28px; }
+  .menu { gap: 22px; }
+  .menu > a:not(.botao) { font-size: 1rem; }
 }
 
 @media (max-width: 860px) {
@@ -296,6 +332,7 @@ button { font: inherit; cursor: pointer; }
   .secao__cabecalho { margin-bottom: 40px; }
   .sobre__grade { grid-template-columns: 1fr; gap: 40px; }
   .feiras { grid-template-columns: 1fr; gap: 20px; }
+  .encomendas { grid-template-columns: minmax(0, 1fr); gap: 36px; padding: 40px 28px; }
 
   .rodape__linha { grid-template-columns: 1fr; text-align: center; justify-items: center; }
   .rodape__direitos { text-align: center; }
@@ -319,6 +356,9 @@ button { font: inherit; cursor: pointer; }
   .feira__data strong { font-size: 1.6rem; }
   .feira__nome { font-size: 1.25rem; }
   .chamada { padding: 48px 20px; border-radius: 28px; }
+  .encomendas { padding: 32px 18px; border-radius: 28px; }
+  .encomendas__form { padding: 22px 18px; }
+  .campo-linha { grid-template-columns: minmax(0, 1fr); }
   .infos { flex-direction: column; align-items: center; margin: 36px 0; }
   .botao--grande { width: 100%; padding: 16px 24px; }
 }

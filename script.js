@@ -151,6 +151,64 @@
     lista.appendChild(li);
   });
 
+  /* ---------- Encomendas e eventos ---------- */
+  var enc = C.encomendas;
+  if (enc) {
+    var beneficios = $("#beneficios");
+    (enc.beneficios || []).forEach(function (t) {
+      var li = el("li");
+      li.appendChild(icone("check"));
+      li.appendChild(el("span", null, t));
+      beneficios.appendChild(li);
+    });
+
+    var tipo = $("#encTipo");
+    (enc.tipos || []).forEach(function (t) {
+      var o = el("option", null, t);
+      o.value = t;
+      tipo.appendChild(o);
+    });
+
+    var minimo = Math.max(1, parseInt(enc.quantidadeMinima, 10) || 1);
+    var qtdCampo = $("#encQtd");
+    qtdCampo.min = minimo;
+    qtdCampo.placeholder = "Ex.: " + Math.max(minimo, 50);
+    $("#encQtdAjuda").textContent = "Mínimo de " + minimo + " unidades";
+
+    var hojeIso = new Date(Date.now() - new Date().getTimezoneOffset() * 60000).toISOString().slice(0, 10);
+    $("#encData").min = hojeIso;
+
+    $("#formEncomenda").addEventListener("submit", function (ev) {
+      ev.preventDefault();
+      var qtd = parseInt(qtdCampo.value, 10);
+      if (!qtd || qtd < minimo) {
+        qtdCampo.setAttribute("aria-invalid", "true");
+        avisar("Informe pelo menos " + minimo + " unidades 🍪");
+        qtdCampo.focus();
+        return;
+      }
+      qtdCampo.removeAttribute("aria-invalid");
+
+      var linhas = [
+        "Olá, " + C.nome + "! Gostaria de fazer uma *encomenda de mais unidades*:",
+        "",
+        "• Para: " + tipo.value,
+        "• Quantidade: " + qtd + " cookies"
+      ];
+      var data = $("#encData").value;
+      if (data) linhas.push("• Data do evento: " + data.split("-").reverse().join("/"));
+      var obs = $("#encObs").value.trim();
+      if (obs) linhas.push("• Observações: " + obs);
+      linhas.push("", "Pode me passar os valores e sabores disponíveis?");
+
+      var url = linkWhatsapp(linhas.join("\n"));
+      var janela = window.open(url, "_blank", "noopener");
+      if (!janela) window.location.href = url;
+    });
+
+    qtdCampo.addEventListener("input", function () { qtdCampo.removeAttribute("aria-invalid"); });
+  }
+
   /* ---------- Sobre ---------- */
   var sobreTexto = $("#sobreTexto");
   (C.sobre.paragrafos || []).forEach(function (t) {

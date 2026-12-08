@@ -114,6 +114,34 @@ window.COOKILI = {
     ]
   },
 
+  /* ---------- ENCOMENDAS E EVENTOS ----------
+     Pedidos em maior quantidade (empresas, festas, brindes).
+     O botão abre o WhatsApp com uma mensagem de encomenda já pronta.
+     - tipos: opções que aparecem no campo "Para quê?"
+     - quantidadeMinima: menor quantidade aceita no formulário
+     - beneficios: lista de vantagens (pode adicionar ou remover linhas) */
+  encomendas: {
+    menu: "Encomendas",
+    etiqueta: "Encomendas e Eventos",
+    titulo: "Cookies para o seu evento",
+    texto: "Vai receber clientes, presentear a equipe ou celebrar uma data especial? Fazemos encomendas em maior quantidade com preço especial.",
+    beneficios: [
+      "Preço especial para grandes quantidades",
+      "Eventos corporativos, reuniões e coffee breaks",
+      "Festas, aniversários e casamentos",
+      "Brindes e lembrancinhas personalizadas"
+    ],
+    tipos: [
+      "Evento corporativo",
+      "Festa ou aniversário",
+      "Casamento",
+      "Brindes e lembrancinhas",
+      "Outro"
+    ],
+    quantidadeMinima: 20,
+    botao: "Pedir orçamento pelo WhatsApp"
+  },
+
   /* ---------- NOSSA HISTÓRIA ----------
      Use **palavra** para deixar em negrito. */
   sobre: {

@@ -36,6 +36,7 @@ Quase tudo fica em **um arquivo só: `conteudo.js`**. Ali estão os textos, sabo
 | Mudar telefone/WhatsApp | `contato > telefone` e `contato > whatsapp` (WhatsApp: 55 + DDD + número, só números) |
 | Mudar endereço/horário | `contato > endereco` e `contato > horario` |
 | Divulgar uma feira | Em `feiras > lista`, preencha nome, `data` (DD/MM/AAAA), horário e endereço, e mude `mostrar` para `true`. Feiras que já passaram somem sozinhas |
+| Mudar textos ou opções de Encomendas | Bloco `encomendas`: título, vantagens (`beneficios`), opções do campo "Para quê?" (`tipos`) e `quantidadeMinima` |
 | Mostrar Facebook ou TikTok | Cole o link em `redes > facebook` / `redes > tiktok` (vazio = ícone escondido) |
 
 ### Trocar ou adicionar fotos
@@ -48,6 +49,9 @@ Quase tudo fica em **um arquivo só: `conteudo.js`**. Ali estão os textos, sabo
 
 ## 🛒 Como funciona o pedido
 O cliente adiciona cookies ao carrinho e clica em **Enviar pedido pelo WhatsApp**. Abre uma conversa com o número configurado e a mensagem já preenchida (itens, quantidades e total). Não há pagamento online.
+
+## 📦 Como funciona a encomenda de mais unidades
+Na seção **Encomendas e Eventos** o cliente escolhe o tipo de evento, a quantidade, a data e as observações. O botão abre o WhatsApp com uma mensagem de *encomenda de mais unidades* já preenchida, pronta para você responder com o orçamento.
 
 ## 🚀 Publicar no ar (GitHub Pages, grátis)
 1. No repositório: **Settings > Pages**.
